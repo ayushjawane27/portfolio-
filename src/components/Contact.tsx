@@ -68,7 +68,7 @@ export const Contact: React.FC = () => {
             GET IN <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00FF87] via-[#00F0FF] to-purple-400">TOUCH</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base font-light max-w-xl mt-2">
-            Open for software engineering positions, internships, and high-impact developer opportunities.
+            Open to entry-level Python Developer and backend development opportunities.
           </p>
           <div className="h-1 w-20 bg-gradient-to-r from-[#00FF87] to-transparent mt-3" />
         </div>
@@ -168,11 +168,11 @@ export const Contact: React.FC = () => {
               href={personal.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="Ayush_Jawane_Resume.pdf"
+              download="Ayush_Jawane_Python_Developer_Resume.pdf"
               className="w-full py-4 rounded-2xl border border-[#00FF87]/40 bg-[#00FF87]/10 hover:bg-[#00FF87]/20 text-[#00FF87] font-kanit font-bold text-xs tracking-widest uppercase flex items-center justify-center space-x-2 transition-all hover:scale-[1.02] shadow-lg shadow-[#00FF87]/15"
             >
               <Download className="w-4 h-4" />
-              <span>DOWNLOAD VERIFIED RESUME (PDF)</span>
+              <span>DOWNLOAD RESUME (PDF)</span>
             </a>
           </div>
 
@@ -244,7 +244,7 @@ export const Contact: React.FC = () => {
                     name="subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    placeholder="Software Engineering Opportunity / Project Discussion"
+                    placeholder="Python Developer Opportunity / Project Discussion"
                     className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 focus:border-[#00FF87] focus:outline-none text-white text-sm font-light transition-colors"
                   />
                 </div>

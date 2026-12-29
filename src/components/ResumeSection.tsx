@@ -22,7 +22,7 @@ export const ResumeSection: React.FC = () => {
             MY <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00FF87] via-[#00F0FF] to-purple-400">RESUME</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base font-light max-w-xl mt-2">
-            Verified official resume of Ayush Jawane — Software Developer & AI/ML Engineer.
+            Latest resume of Ayush Jawane — Python Developer.
           </p>
           <div className="h-1 w-20 bg-gradient-to-r from-[#00FF87] to-transparent mt-3" />
         </div>
@@ -44,7 +44,7 @@ export const ResumeSection: React.FC = () => {
                 </span>
               </div>
               <p className="text-xs font-mono text-gray-400 mt-1">
-                Updated for Software Engineering & AI/ML Positions • Single-Page Complete Resume
+                Updated for Python Developer Positions • Single-Page Complete Resume
               </p>
             </div>
           </div>
@@ -64,7 +64,7 @@ export const ResumeSection: React.FC = () => {
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              download="Ayush_Jawane_Resume.pdf"
+              download="Ayush_Jawane_Python_Developer_Resume.pdf"
               className="flex-1 md:flex-none px-6 py-3 rounded-full border border-[#00FF87]/50 bg-[#00FF87]/15 hover:bg-[#00FF87]/25 text-[#00FF87] font-kanit font-bold text-xs tracking-widest uppercase flex items-center justify-center space-x-2 transition-all hover:scale-105 shadow-lg shadow-[#00FF87]/15"
             >
               <Download className="w-4 h-4" />
@@ -82,14 +82,14 @@ export const ResumeSection: React.FC = () => {
               <span className="w-3 h-3 rounded-full bg-yellow-500/80 inline-block" />
               <span className="w-3 h-3 rounded-full bg-green-500/80 inline-block" />
               <span className="text-xs font-mono text-gray-400 ml-2">
-                ayush_jawane_resume.pdf
+                Ayush_Jawane_Python_Developer_Resume.pdf
               </span>
             </div>
 
             <div className="flex items-center space-x-3 text-xs font-mono text-gray-400">
               <span className="flex items-center space-x-1 text-[#00FF87]">
                 <CheckCircle2 className="w-3.5 h-3.5" />
-                <span>Verified Upload</span>
+                <span>Current Resume</span>
               </span>
             </div>
           </div>
@@ -112,7 +112,7 @@ export const ResumeSection: React.FC = () => {
                 href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Ayush_Jawane_Resume.pdf"
+                download="Ayush_Jawane_Python_Developer_Resume.pdf"
                 className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl bg-[#00FF87] text-black font-kanit font-bold text-xs uppercase"
               >
                 <Download className="w-4 h-4" />

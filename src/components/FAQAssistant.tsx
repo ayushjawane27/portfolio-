@@ -153,7 +153,7 @@ export const FAQAssistant: React.FC = () => {
               })
             ) : (
               <p className="text-center text-xs font-mono text-gray-400 py-6">
-                No matching answers. Try searching for "Java", "Projects", or "InternPe".
+                No matching answers. Try searching for "Python", "Projects", or "InternPe".
               </p>
             )}
           </div>
@@ -164,7 +164,7 @@ export const FAQAssistant: React.FC = () => {
               href={personal.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="Ayush_Jawane_Resume.pdf"
+              download="Ayush_Jawane_Python_Developer_Resume.pdf"
               className="text-[#00FF87] hover:underline flex items-center space-x-1"
             >
               <Download className="w-3 h-3" />
