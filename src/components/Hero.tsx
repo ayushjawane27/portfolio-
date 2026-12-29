@@ -121,26 +121,26 @@ export const Hero: React.FC<HeroProps> = ({ isVoiceActive, onToggleVoice, onNavi
     let responseText = '';
     let targetSection = '';
 
-    if (query.includes('skill') || query.includes('tech') || query.includes('language') || query.includes('java')) {
-      responseText = "My core skills include Java, Spring Boot, Microservices, REST APIs, Python, and SQL, plus React and AI/ML workflows.";
+    if (query.includes('skill') || query.includes('tech') || query.includes('language') || query.includes('python') || query.includes('java')) {
+      responseText = "My core skills include Python, NumPy, Pandas, scikit-learn, TensorFlow, REST APIs and SQL, plus React and Tailwind CSS.";
       targetSection = 'skills';
     } else if (query.includes('project') || query.includes('work') || query.includes('built')) {
       responseText = "I've built 4 major projects: AI Chat Processor, Predictive Model Evaluation System, Divya-Yatri, and the Trial Equity Backtesting Platform.";
       targetSection = 'projects';
     } else if (query.includes('intern') || query.includes('experience') || query.includes('job')) {
-      responseText = "I interned as a Software Developer Intern at InternPe building an NLP chatbot, and as an AI/ML Intern at MaincraftsTechnology.";
+      responseText = "I interned as a Software Developer Intern at InternPe building an NLP chatbot, and as an AI/ML Intern at Maincrafts Technology.";
       targetSection = 'internships';
     } else if (query.includes('college') || query.includes('education') || query.includes('study') || query.includes('degree')) {
       responseText = "I am pursuing B.Tech in AI & Machine Learning Engineering at IPS Academy, Indore, graduating in 2027.";
       targetSection = 'education';
     } else if (query.includes('contact') || query.includes('email') || query.includes('hire') || query.includes('phone')) {
-      responseText = "You can reach me at ayush.jawane27@gmail.com, or phone at +91-9826647678. I am actively looking for software engineering roles.";
+      responseText = "You can reach me at ayush.jawane27@gmail.com, or phone at +91-9826647678. I am actively looking for entry-level Python Developer roles.";
       targetSection = 'contact';
     } else if (query.includes('resume') || query.includes('cv')) {
       responseText = "You can download my verified resume PDF using the button right here or the navigation bar.";
       window.open(portfolioData.personal.resumeUrl, '_blank');
     } else {
-      responseText = `You asked: "${query}". Ayush is a Java Full Stack & AI/ML Developer from Indore. Let me show you his portfolio!`;
+      responseText = `You asked: "${query}". Ayush is an aspiring Python Developer from Indore. Let me show you his portfolio!`;
     }
 
     speakText(responseText);
@@ -239,13 +239,13 @@ export const Hero: React.FC<HeroProps> = ({ isVoiceActive, onToggleVoice, onNavi
             <div className="flex items-center space-x-3 mb-6">
               <div className="h-0.5 w-8 bg-[#00FF87]" />
               <h2 className="font-kanit font-bold text-lg sm:text-xl md:text-2xl tracking-[0.2em] text-gray-200 uppercase">
-                SOFTWARE DEVELOPER <span className="text-[#00FF87]">|</span> JAVA FULL STACK
+                PYTHON DEVELOPER <span className="text-[#00FF87]">|</span> BACKEND & AI/ML
               </h2>
             </div>
 
             {/* Bio Tagline */}
             <p className="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mb-8 font-light">
-              Pursuing B.Tech in Artificial Intelligence & Machine Learning at <span className="text-white font-medium">IPS Academy, Indore</span> (2027). Building scalable enterprise backend systems with <span className="text-[#00FF87] font-mono">Java</span> & <span className="text-[#00F0FF] font-mono">Spring Boot</span>, and progressing toward AI/ML production pipelines.
+              Pursuing B.Tech in Artificial Intelligence & Machine Learning at <span className="text-white font-medium">IPS Academy, Indore</span> (2027). Building backend applications with <span className="text-[#00FF87] font-mono">Python</span>, <span className="text-[#00F0FF] font-mono">REST APIs</span>, SQL and machine learning.
             </p>
 
             {/* Resume-grounded Feature Pills */}
@@ -282,7 +282,7 @@ export const Hero: React.FC<HeroProps> = ({ isVoiceActive, onToggleVoice, onNavi
                 href={portfolioData.personal.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Ayush_Jawane_Resume.pdf"
+                download="Ayush_Jawane_Python_Developer_Resume.pdf"
                 className="px-7 py-3.5 rounded-full border border-[#00FF87]/50 bg-[#00FF87]/10 hover:bg-[#00FF87]/20 text-[#00FF87] font-kanit font-bold text-xs tracking-[0.2em] uppercase flex items-center space-x-2 transition-all hover:scale-105 shadow-lg shadow-[#00FF87]/15"
               >
                 <Download className="w-4 h-4" />
@@ -383,7 +383,7 @@ export const Hero: React.FC<HeroProps> = ({ isVoiceActive, onToggleVoice, onNavi
                 <div className="relative w-full aspect-[4/5] bg-gradient-to-b from-gray-900 to-[#080808] flex items-center justify-center overflow-hidden">
                   <img
                     src={avatarImageSrc}
-                    alt="Ayush Jawane - Software Developer"
+                    alt="Ayush Jawane - Python Developer"
                     className="w-full h-full object-cover object-top filter contrast-[1.04] brightness-[1.02] transition-opacity duration-75"
                     loading="eager"
                   />
@@ -410,7 +410,7 @@ export const Hero: React.FC<HeroProps> = ({ isVoiceActive, onToggleVoice, onNavi
                         Ayush Jawane
                       </span>
                       <span className="text-[11px] font-mono text-[#00FF87]">
-                        Java Full Stack Developer
+                        Python Developer
                       </span>
                     </div>
 
@@ -438,7 +438,7 @@ export const Hero: React.FC<HeroProps> = ({ isVoiceActive, onToggleVoice, onNavi
                       <button
                         onClick={() =>
                           speakText(
-                            "Hi, I'm Ayush Jawane! I'm a Java Full Stack Developer from Indore with hands-on experience in Spring Boot, Microservices, and AI/ML workflows."
+                            "Hi, I'm Ayush Jawane! I'm a Python Developer from Indore with practical experience in Python, APIs, data processing and machine learning."
                           )
                         }
                         className="p-3 rounded-full bg-[#00FF87]/15 hover:bg-[#00FF87]/25 border border-[#00FF87]/40 text-[#00FF87] transition-all"

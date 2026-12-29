@@ -80,7 +80,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isVoiceActive, onToggleVoice }) 
               AYUSH<span className="text-[#00FF87]">.DEV</span>
             </span>
             <span className="text-[10px] font-mono text-gray-400 -mt-1 hidden sm:inline">
-              Software Developer
+              Python Developer
             </span>
           </div>
         </a>
@@ -133,7 +133,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isVoiceActive, onToggleVoice }) 
             href={portfolioData.personal.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            download="Ayush_Jawane_Resume.pdf"
+            download="Ayush_Jawane_Python_Developer_Resume.pdf"
             className="flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full border border-[#00FF87]/40 bg-[#00FF87]/10 hover:bg-[#00FF87]/20 text-[#00FF87] font-kanit font-semibold text-xs tracking-wider transition-all hover:scale-105 shadow-sm shadow-[#00FF87]/20"
           >
             <Download className="w-3.5 h-3.5" />
@@ -191,7 +191,7 @@ export const Navbar: React.FC<NavbarProps> = ({ isVoiceActive, onToggleVoice }) 
               href={portfolioData.personal.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="Ayush_Jawane_Resume.pdf"
+              download="Ayush_Jawane_Python_Developer_Resume.pdf"
               className="w-full py-2.5 rounded-xl border border-[#00FF87]/40 bg-[#00FF87]/10 text-[#00FF87] font-kanit font-bold text-xs tracking-wider flex items-center justify-center space-x-2"
             >
               <Download className="w-4 h-4" />

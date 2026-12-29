@@ -40,7 +40,7 @@ export const About: React.FC = () => {
             
             <h3 className="font-kanit font-bold text-2xl sm:text-3xl text-white uppercase tracking-wider mb-6 flex items-center space-x-3">
               <span className="text-[#00FF87]">#</span>
-              <span>Software Developer & AI/ML Engineer</span>
+              <span>Python Developer & AI/ML Student</span>
             </h3>
 
             <p className="text-gray-300 text-base sm:text-lg leading-relaxed font-light mb-6">
@@ -48,7 +48,7 @@ export const About: React.FC = () => {
             </p>
 
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed font-light mb-8">
-              Based in <span className="text-white font-medium">Rau, Indore</span>, I combine clean object-oriented architecture in <span className="text-[#00FF87] font-mono">Java & Spring Boot</span> with modern machine learning methodologies in <span className="text-[#00F0FF] font-mono">Python</span>. Whether building robust REST APIs, optimizing relational schemas in MySQL/PostgreSQL, or developing context-aware NLP models, my objective is delivering scalable, production-grade solutions.
+              Based in <span className="text-white font-medium">Rau, Indore</span>, I focus on <span className="text-[#00FF87] font-mono">Python</span> backend applications, <span className="text-[#00F0FF] font-mono">REST APIs</span>, database integration, and building useful machine learning projects.
             </p>
 
             {/* Quick Fact Badges */}
@@ -80,11 +80,11 @@ export const About: React.FC = () => {
                 href={personal.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Ayush_Jawane_Resume.pdf"
+                download="Ayush_Jawane_Python_Developer_Resume.pdf"
                 className="px-6 py-3 rounded-full border border-[#00FF87]/50 bg-[#00FF87]/10 hover:bg-[#00FF87]/20 text-[#00FF87] font-kanit font-bold text-xs tracking-widest uppercase flex items-center space-x-2 transition-all hover:scale-105"
               >
                 <Download className="w-4 h-4" />
-                <span>DOWNLOAD VERIFIED RESUME</span>
+                <span>DOWNLOAD RESUME</span>
               </a>
             </div>
           </div>
@@ -152,7 +152,7 @@ export const About: React.FC = () => {
                 </span>
               </div>
               <p className="text-xs text-gray-300 font-light leading-relaxed">
-                Currently engaged in advanced study of Neural Networks, Natural Language Processing, Microservice architecture, and enterprise software engineering at IPS Academy, Indore.
+                Studying AI and Machine Learning at IPS Academy, Indore, with a focus on Python, data processing, NLP and backend development.
               </p>
             </div>
           </div>

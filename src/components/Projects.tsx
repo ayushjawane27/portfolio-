@@ -39,7 +39,7 @@ export const Projects: React.FC = () => {
             FEATURED <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00FF87] via-[#00F0FF] to-purple-400">PROJECTS</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base font-light max-w-2xl mt-2">
-            Engineered using modern Java, Python, REST APIs, and Machine Learning algorithms.
+            Projects in Python, REST APIs, machine learning, web development and data analytics.
           </p>
           <div className="h-1 w-20 bg-gradient-to-r from-[#00FF87] to-transparent mt-3" />
         </div>

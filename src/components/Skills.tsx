@@ -12,7 +12,7 @@ import {
   CheckCircle,
 } from 'lucide-react';
 
-type SkillCategory = 'all' | 'programming' | 'backend' | 'frontend' | 'database' | 'tools' | 'competencies';
+type SkillCategory = 'all' | 'programming' | 'libraries' | 'backend' | 'frontend' | 'database' | 'tools' | 'competencies';
 
 export const Skills: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<SkillCategory>('all');
@@ -21,6 +21,7 @@ export const Skills: React.FC = () => {
   const categories = [
     { key: 'all', label: 'ALL SKILLS', icon: Layers },
     { key: 'programming', label: 'LANGUAGES', icon: Code },
+    { key: 'libraries', label: 'PYTHON LIBRARIES', icon: Cpu },
     { key: 'backend', label: 'BACKEND & APIS', icon: Server },
     { key: 'frontend', label: 'FRONTEND', icon: Layout },
     { key: 'database', label: 'DATABASES', icon: Database },
@@ -31,6 +32,7 @@ export const Skills: React.FC = () => {
   const getAllSkills = () => {
     return [
       ...skills.programming.map((s) => ({ ...s, group: 'Languages' })),
+      ...skills.libraries.map((s) => ({ ...s, group: 'Python Libraries' })),
       ...skills.backend.map((s) => ({ ...s, group: 'Backend' })),
       ...skills.frontend.map((s) => ({ ...s, group: 'Frontend' })),
       ...skills.database.map((s) => ({ ...s, group: 'Databases' })),
@@ -41,7 +43,7 @@ export const Skills: React.FC = () => {
 
   const getFilteredSkills = () => {
     if (activeCategory === 'all') return getAllSkills();
-    return skills[activeCategory].map((s) => ({ ...s, group: activeCategory }));
+    return skills[activeCategory].map((s) => ({ ...s, group: activeCategory === 'libraries' ? 'Python Libraries' : activeCategory }));
   };
 
   const displayedSkills = getFilteredSkills();
@@ -62,7 +64,7 @@ export const Skills: React.FC = () => {
             TECHNICAL <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00FF87] via-[#00F0FF] to-purple-400">SKILLS</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base font-light max-w-xl mt-2">
-            Grounded directly in Ayush's verified resume and engineering project deliverables.
+            Programming, libraries, APIs, databases and tools from Ayush's current resume.
           </p>
           <div className="h-1 w-20 bg-gradient-to-r from-[#00FF87] to-transparent mt-3" />
         </div>
@@ -126,7 +128,7 @@ export const Skills: React.FC = () => {
               <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between">
                 <span className="text-[10px] font-mono text-gray-400 flex items-center space-x-1">
                   <CheckCircle className="w-3 h-3 text-[#00FF87]" />
-                  <span>Production Verified</span>
+                  <span>Resume skill</span>
                 </span>
                 <span className="text-[10px] font-mono text-[#00FF87]/70 opacity-0 group-hover:opacity-100 transition-opacity">
                   Ayush Jawane

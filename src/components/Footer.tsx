@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
               AYUSH <span className="text-[#00FF87]">JAWANE</span>
             </span>
             <span className="text-xs font-mono text-gray-400 mt-1">
-              Software Developer | Java Full Stack | AI/ML Enthusiast
+              Python Developer | Backend Development | AI/ML
             </span>
             <span className="text-[11px] font-mono text-gray-500 mt-0.5">
               IPS Academy, Indore • Class of 2027
@@ -57,7 +57,7 @@ export const Footer: React.FC = () => {
               href={personal.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="Ayush_Jawane_Resume.pdf"
+              download="Ayush_Jawane_Python_Developer_Resume.pdf"
               className="px-4 py-3 rounded-2xl bg-[#00FF87]/10 border border-[#00FF87]/30 text-[#00FF87] hover:bg-[#00FF87]/20 transition-all text-xs font-kanit font-bold tracking-wider flex items-center space-x-1.5"
               title="Download Resume"
             >
@@ -70,7 +70,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Credits & Back to Top */}
         <div className="flex flex-col sm:flex-row items-center justify-between pt-8 gap-4 text-xs font-mono text-gray-500">
           <div className="text-center sm:text-left">
-            <span>© {new Date().getFullYear()} Ayush Jawane. Built to match amitmanmode.me design excellence.</span>
+            <span>© {new Date().getFullYear()} Ayush Jawane. Portfolio.</span>
           </div>
 
           <button
